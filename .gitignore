@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# PyInstaller build output
+build/
+build_*/
+dist/
+dist_*/
+*.spec.bak_*
+
+# Logs & temp
+*.log
+.tmp_*
+*.m3u
+
+# Backups & drafts
+*.bak_*
+*.bak
+iptv_channels_new.json
+*_副本.*
+iptv_pure.txt
